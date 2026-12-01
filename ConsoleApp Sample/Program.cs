@@ -187,39 +187,3 @@ CI/CD باعث خودکار شدن Build، Test و Deployment می‌شود و �
 بخش سیزدهم: Messaging
 ۵۰. در پروژه‌های دات‌نت، چه زمانی استفاده از Message Broker مانند RabbitMQ ضروری است و چه مزیتی دارد؟
 زمانی که چند سرویس نیاز به تبادل پیام غیرهم‌زمان، پردازش مستقل و کاهش وابستگی مستقیم دارند، استفاده از Message Broker مانند RabbitMQ مناسب است. Producer پیام را منتشر می‌کند و Consumer آن را دریافت و پردازش می‌کند. این روش باعث Loose Coupling، افزایش Scalability، مدیریت بهتر بار و تحمل اختلالات موقت می‌شود. برای اطمینان از پردازش صحیح باید Retry، Acknowledgment، Dead Letter Queue و Idempotency در نظر گرفته شوند.
-نکات طلایی برای مرور قبل از آزمون
-این موارد را حتماً به خاطر بسپار؛ معمولاً در سؤال‌های مفهومی و مصاحبه‌های .NET اهمیت زیادی دارند.
-موضوع	نکته کلیدی
-Singleton	Thread Safety و Global State
-Repository	جداسازی Data Access از Business Logic
-ML.NET	آموزش و اجرای مدل داخل .NET
-Binary Search	نیازمند داده مرتب، پیچیدگی O(log n)
-Parallel	مناسب پردازش CPU-bound
-Async/Await	مناسب عملیات I/O-bound
-Unit Test	تست مستقل با Mock
-Integration Test	تست تعامل واقعی اجزا
-Index	خواندن سریع‌تر، نوشتن پرهزینه‌تر
-SQL Injection	Parameterized Query
-JWT	Stateless Authentication
-Memory Cache	حافظه همان Instance
-Distributed Cache	اشتراک Cache بین Instanceها
-Load Balancer	توزیع بار بین سرورها
-Queue	ارتباط غیرهم‌زمان
-Merge	حفظ تاریخچه Branchها
-Rebase	تاریخچه خطی با بازنویسی Commitها
-CI/CD	خودکارسازی Build، Test و Deployment
-Docker	محیط اجرای یکسان
-RabbitMQ	ارتباط پیام‌محور و غیرهم‌زمان
-چند نکته مهم که ممکن است در آزمون دام باشند
-1. Task الزاماً Thread جدید ایجاد نمی‌کند.
-2. async/await با Parallel Programming یکسان نیست.
-3. Singleton باید Thread-Safe باشد.
-4. Repository همیشه برای EF Core ضروری نیست.
-5. Distinct() برای حذف تکراری‌ها گزینه ساده و مناسبی است.
-6. Binary Search فقط روی داده مرتب کاربرد دارد.
-7. زیاد بودن Indexها می‌تواند سرعت عملیات نوشتن را کاهش دهد.
-8. JWT به‌تنهایی به معنی Authorization نیست؛ احراز هویت و مجوزدهی دو مفهوم متفاوت‌اند.
-9. Cache بدون سیاست Invalidation می‌تواند داده قدیمی برگرداند.
-10. Rebase روی Branch مشترک می‌تواند برای سایر اعضای تیم مشکل ایجاد کند.
-پیشنهاد من برای آزمون ۵۰ دقیقه‌ای: اول سؤال‌هایی را جواب بده که پاسخشان را سریع می‌دانی. برای سؤال‌های تشریحی از این الگو استفاده کن: تعریف مفهوم، کاربرد، مزیت و یک محدودیت. این ساختار کمک می‌کند پاسخ کوتاه اما کامل و حرفه‌ای بنویسی.
-Do you like this personality?
